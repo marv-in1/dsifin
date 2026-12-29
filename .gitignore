@@ -1,0 +1,9 @@
+# DSiFin - Jellyfin client for Nintendo DSi
+# Licensed under the GNU GPL v3; see COPYING.
+build/
+*.elf
+*.nds
+*.map
+*.lst
+*.o
+*.d
